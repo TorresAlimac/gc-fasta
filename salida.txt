@@ -1,0 +1,1 @@
+secuencia_1: 53.33% GC
